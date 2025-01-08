@@ -6,6 +6,9 @@ If you'd prefer a video walkthrough, please see the short video below. If not, a
 # UI Walkthrough
 ## [Header/Master Page](https://github.com/jakesjordan00/NBAdb/blob/master/Site.Master.cs)
 ![Header & Scoreboard](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/header2.PNG)
+Uses [todaysScoreboard_00](https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json) to retrieve today's games. Each time a page is refreshed, it checks to see if we've landed on a new page or not. If we have, it will hit the end point and cache the values we see. In an effort to reduce loading time, if it is postback, we will instead just pull from those cached values. This code will also go to the [Broadcasts.cs](https://github.com/jakesjordan00/NBAdb/blob/master/Broadcasts.cs) file, which utilizes the [channels_00](https://cdn.nba.com/static/json/liveData/channels/v2/channels_00.json) endpoint, to determine whether the game should be streamed on League Pass, ESPN or TNT(HBO/MAX). Depending on which, the 'LP' ('ESPN', 'TNT' respectively) will link to the corresponding service. If it is League Pass, we are able to link directly to the game using its game_id. 
+
+The code follows the same load time reduction principle as it travels to the 
 
 ## [Bus Driver](https://github.com/jakesjordan00/NBAdb/blob/master/BusDriver.aspx.cs)
 This page is how I go about obtaining the vast majority of the data for this project. Here, we see two sections; Current Database Status and Load Settings.
