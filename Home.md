@@ -27,3 +27,17 @@ Provides a checkbox list for the 2020/21-2024/25 seasons for 'first time load', 
 This page is functionally the same as BusDriver, but formatted for Playoff data. It utilizes two PlayoffBracket endpoints, [Playoffs](https://stats.nba.com/stats/playoffbracket?LeagueID=00&SeasonYear=2024&State=2) and [Play-In](https://stats.nba.com/stats/playoffbracket?LeagueID=00&SeasonYear=2024&State=1). These two are linked to 2024, but are dynamic within the code.
 
 ![Playoffs](https://github.com/jakesjordan00/NBAdb/blob/master/Documentation/Playoffs.PNG)
+
+## [Prop Toolbox](https://github.com/jakesjordan00/NBAdb/blob/master/PropToolbox.aspx)
+Based off historical data, this page will show you the likelihood up to 8 players meeting the values you choose for up to ten different props. It also allows for selecting up to 3 DNP players. After selecting the desired players, props and values, and DNP players, the code will use the Box Score data to find the games in which all specified players were designated as Active AND logged over half their average Minutes/game. If there are DNPs selected, it will look for games in which the Active players meet the above conditions, and if the DNP players were labeled as Inactive OR logged LESS than half their average Minutes/game. It will then check each player's respective props to see if they met the conditions you specified in that pool of games. 
+
+**Player Select and Implied Odds** ![Player Select and Implied Odds](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/toolbox1v2.PNG)
+
+If you wanted to instead set your props to look for Unders, simply check the corresponding checkbox next to each prop! After selecting more than one player or DNP player, click Smart Fill and the minimum prop values for each prop will be filled in for all games in which your selected players have played/DNP.
+
+**Player Averages and NBA media Team Notes**
+![Player Averages and NBA media Team Notes](https://github.com/jakesjordan00/NBAdb/blob/master/Documentation/Toolbox3.PNG)
+
+**Team Stats and Starting Lineups** 
+
+![Team Stats and Starting Lineups](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/Toolbox2.PNG)
