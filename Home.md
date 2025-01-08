@@ -24,3 +24,6 @@ Provides a checkbox list for the 2020/21-2024/25 seasons for 'first time load', 
 
 
 ## [Playoffs](https://github.com/jakesjordan00/NBAdb/blob/master/Playoffs.aspx.cs)
+This page is functionally the same as BusDriver, but formatted for Playoff data. It utilizes two PlayoffBracket endpoints, [Playoffs](https://stats.nba.com/stats/playoffbracket?LeagueID=00&SeasonYear=2024&State=2) and [Play-In](https://stats.nba.com/stats/playoffbracket?LeagueID=00&SeasonYear=2024&State=1). These two are linked to 2024, but are dynamic within the code.
+
+![Playoffs](https://github.com/jakesjordan00/NBAdb/blob/master/Documentation/Playoffs.PNG)
