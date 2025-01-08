@@ -44,3 +44,12 @@ If you wanted to instead set your props to look for Unders, simply check the cor
 ## [First Baskets](https://github.com/jakesjordan00/NBAdb/blob/master/FirstBaskets.aspx.cs)
 This page will return the implied probability of a specified player recording the first made basket of a game, taking into account starting lineups, matchups and opponent starting lineups. In order to determine which baskets were actually the first recorded basket of a particular game, I created the SQL code found [here](https://github.com/jakesjordan00/NBAdb/tree/master/SQL/FirstBaskets), which parses the PlayByPlay data to find what we need.
 ![First Baskets](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/First%20Baskets.PNG)
+## [Admin](https://github.com/jakesjordan00/NBAdb/blob/master/Admin.aspx.cs)
+This page executes a few routine administrator processes.
+### [Game Notes](https://github.com/jakesjordan00/NBAdb/tree/master/Game%20Notes)
+This process pulls the Name for all 30 teams, then navigates to nba.com/gamesnotes/team.pdf, downloads the file and saves it to the repository. Here's a link to my favorite team, the [Pelicans](https://www.nba.com/gamenotes/pelicans.pdf). In the case of the 76ers and Trail Blazers, their links are changed to use sixers and blazers.
+### [Injury Report](https://github.com/jakesjordan00/NBAdb/tree/master/Injury%20Report)
+This process gets the current datetime, finds the most recent Injury Report posted by the [NBA Official's website](https://official.nba.com/nba-injury-report-2024-25-season/) and saves it to the repository. A new Injury Report is posted every hour, bottom of. Here is the most recent Injury report as of [5:44pm 1/8/2025](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-01-08_05PM.pdf)
+
+### Game Schedule
+This process updates the database with the current season's schedule. If any changes were or weren't made, this process will account for it.
