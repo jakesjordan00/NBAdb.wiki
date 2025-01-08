@@ -41,3 +41,6 @@ If you wanted to instead set your props to look for Unders, simply check the cor
 **Team Stats and Starting Lineups** 
 
 ![Team Stats and Starting Lineups](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/Toolbox2.PNG)
+## [First Baskets](https://github.com/jakesjordan00/NBAdb/blob/master/FirstBaskets.aspx.cs)
+This page will return the implied probability of a specified player recording the first made basket of a game, taking into account starting lineups, matchups and opponent starting lineups. In order to determine which baskets were actually the first recorded basket of a particular game, I created the SQL code found [here](https://github.com/jakesjordan00/NBAdb/tree/master/SQL/FirstBaskets), which parses the PlayByPlay data to find what we need.
+![First Baskets](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/First%20Baskets.PNG)
