@@ -3,8 +3,10 @@ Welcome to the NBAdb wiki! Below you'll find a quick walkthrough of my C#/ASP.ne
 If you'd prefer a video walkthrough, please see the short video below. If not, a Text and Image walkthrough will follow. Thank you for your time!
 # UI Video Demo
 
-
 # UI Walkthrough
+## [Header/Master Page](https://github.com/jakesjordan00/NBAdb/blob/master/Site.Master.cs)
+![Header & Scoreboard](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/header.PNG)
+
 ## [Bus Driver](https://github.com/jakesjordan00/NBAdb/blob/master/BusDriver.aspx.cs)
 This page is how I go about obtaining the vast majority of the data for this project. Here, we see two sections; Current Database Status and Load Settings.
 ### Current Database Status
