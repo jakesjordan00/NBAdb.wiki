@@ -49,7 +49,15 @@ This page executes a few routine administrator processes.
 ### [Game Notes](https://github.com/jakesjordan00/NBAdb/tree/master/Game%20Notes)
 This process pulls the Name for all 30 teams, then navigates to nba.com/gamesnotes/team.pdf, downloads the file and saves it to the repository. Here's a link to my favorite team, the [Pelicans](https://www.nba.com/gamenotes/pelicans.pdf). In the case of the 76ers and Trail Blazers, their links are changed to use sixers and blazers.
 ### [Injury Report](https://github.com/jakesjordan00/NBAdb/tree/master/Injury%20Report)
-This process gets the current datetime, finds the most recent Injury Report posted by the [NBA Official's website](https://official.nba.com/nba-injury-report-2024-25-season/) and saves it to the repository. A new Injury Report is posted every hour, bottom of. Here is the most recent Injury report as of [5:44pm 1/8/2025](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-01-08_05PM.pdf)
-
+This process gets the current datetime to find the most recent Injury Report posted by the [NBA Official's website](https://official.nba.com/nba-injury-report-2024-25-season/), which it then saves it to the repository. A new Injury Report is posted every hour, bottom of. Here is the most recent Injury report as of [5:44pm 1/8/2025](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-01-08_05PM.pdf)
 ### Game Schedule
-This process updates the database with the current season's schedule. If any changes were or weren't made, this process will account for it.
+Leveraging the [scheduleLeagueV2_1](https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json) endpoint, this process updates the database with the current season's schedule. If any changes were or weren't made, this process will account for it.
+### Data Refresh
+This process updates our entire database with any new data. To do so, it finds the largest date in our game table, stores it, then deletes everything from the game, teamBox and playerBox tables. After that, it queries the GameSchedule table for all games since our stored date and current datetime, hits the BoxScore and PlayByPlay endpoints for the most recent data, then inserts into the aforementioned tables.
+### Starting Lineups
+This process immediately throws itself to the [StartingLineups.cs](https://github.com/jakesjordan00/NBAdb/blob/master/StartingLineups.cs) file and grabs every distinct date from the GameSchedule Table that isn't a PreSeason game. It formats the date as YYYYMMDD, but as a string. 
+
+It then executes the [StarterUpdateCheck](https://github.com/jakesjordan00/NBAdb/blob/master/SQL/Admin/StarterUpdateCheck.sql) procedure, which pulls the date, as well as each game_id. For each date in the table, it will hit the 00_daily_lineups endpoint and either insert new data for each game, or update an existing lineup depending on if the current game_id is found in the list we pulled from StarterUpdateCheck. 
+
+Here is the link for today's starting lineups, [Jan 8, 2025](https://stats.nba.com/js/data/leaders/00_daily_lineups_20250108.json).
+
