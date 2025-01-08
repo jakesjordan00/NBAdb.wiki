@@ -5,7 +5,7 @@ If you'd prefer a video walkthrough, please see the short video below. If not, a
 
 # UI Walkthrough
 ## [Header/Master Page](https://github.com/jakesjordan00/NBAdb/blob/master/Site.Master.cs)
-![Header & Scoreboard](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/header.PNG)
+![Header & Scoreboard](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/header2.PNG)
 
 ## [Bus Driver](https://github.com/jakesjordan00/NBAdb/blob/master/BusDriver.aspx.cs)
 This page is how I go about obtaining the vast majority of the data for this project. Here, we see two sections; Current Database Status and Load Settings.
