@@ -2,7 +2,8 @@ Welcome to the NBAdb wiki! Below you'll find a quick walkthrough of my C#/ASP.ne
 
 If you'd prefer a video walkthrough, please see the short video below. If not, a Text and Image walkthrough will follow. Thank you for your time!
 # UI Video Demo
-<iframe width="560" height="315" src="https://www.youtube.com/embed/THm5T9SssSk?si=2JJlvoFOC7t6-OAy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![image](https://github.com/user-attachments/assets/b5b3ebb8-4852-4b8a-94ff-ab848954d84a)(https://www.youtube.com/watch?v=THm5T9SssSk)
+
 
 # UI Walkthrough
 ## [Header/Master Page](https://github.com/jakesjordan00/NBAdb/blob/master/Site.Master.cs)
